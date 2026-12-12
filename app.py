@@ -21,7 +21,7 @@ difficulty = st.selectbox("Difficulty",
 model = st.radio( "Choose AI Model",
     ["openai/gpt-oss-120b","openai/gpt-oss-20b","qwen/qwen3.8-27b"]
 )
-key=st.secrets["GROQ_API_KEY"]
+key=st.secrets["groq_api_key"]
 client=Groq(api_key=key)
 prompt = f"Generate 5 interview questions for the role of {role} at {difficulty} difficulty level."
 if st.button("Generate response"):
