@@ -6,7 +6,7 @@ st.caption("Created by MADHU")
 with st.sidebar:
     st.title("My Dashboard")
     with st.expander("My Profile"):
-        st.write("Name: Madhupriyalakshmi)
+        st.write("Name: Madhupriyalakshmi")
         st.write("Year: 3rd Year")
         st.write("College: Sethu Institute Of Technology")
         st.write("Self Introduction: I am a B.Tech AI & DS student interested in learning new technologies.")
