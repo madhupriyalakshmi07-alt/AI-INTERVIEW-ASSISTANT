@@ -2,11 +2,11 @@ import streamlit as st
 from groq import Groq
 st.set_page_config(page_title="AI_INTERVIEW_ASSIST")
 st.title("AI INTERVIEW ASSISTANT")
-st.caption("Created by KAVYAA")
+st.caption("Created by MADHU")
 with st.sidebar:
     st.title("My Dashboard")
     with st.expander("My Profile"):
-        st.write("Name: Kavyaa")
+        st.write("Name: Madhupriyalakshmi)
         st.write("Year: 3rd Year")
         st.write("College: Sethu Institute Of Technology")
         st.write("Self Introduction: I am a B.Tech AI & DS student interested in learning new technologies.")
